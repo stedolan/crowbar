@@ -119,7 +119,7 @@ let get_data chan buf off len =
      for i = off to off + len - 1 do
        Bytes.set buf i (Char.chr (Random.State.bits rand land 0xff))
      done;
-     len - off
+     len
   | Fd ch ->
      Unix.read ch buf off len
 
